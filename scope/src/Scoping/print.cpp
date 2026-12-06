@@ -1,14 +1,24 @@
-#include "Scoping/print.hpp"
+#include "scoping/print.hpp"
 #include <iostream>
 
 void print() {
 	std::cout << "gloable function\n";
 }
 
-namespace Scoping {
+namespace { // local link
+
+	void isstring() {
+		// validation, dont know :(
+	}
+
+}
+
+
+
+namespace scoping {
 
 	// nested namespace
-	namespace Nscoping {
+	namespace nested_scope {
 		void print() {
 			std::cout << "nested print\n";
 		}
@@ -21,7 +31,7 @@ namespace Scoping {
 	void printMsg(){
 		print();
 		::print(); //will call the one otuside the namspace or globle func
-		Nscoping::print();
+		nested_scope::print();
 	}
 }
 

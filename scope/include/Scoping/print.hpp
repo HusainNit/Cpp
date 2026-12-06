@@ -2,9 +2,9 @@
 
 void print();
 
-namespace Scoping {
+namespace scoping {
 
-	namespace Nscoping {
+	namespace nested_scope {
 		void print();
 	};
 
