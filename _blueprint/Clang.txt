@@ -1,0 +1,20 @@
+installing:
+
+sudo apt update
+sudo apt install -y clang clang-format clang-tidy
+
+pacman -Syu
+pacman -S --needed mingw-w64-ucrt-x86_64-clang mingw-w64-ucrt-x86_64-clang-tools-extra
+
+
+
+setting:
+In Visual Studio, open Tools > Options > Text Editor > C/C++ > Code Style > Formatting > General. Check Enable ClangFormat support,
+
+
+Open Tools > Options > Text Editor > Code Cleanup. Check Run Code Cleanup profile on Save, and click Configure Code Cleanup to ensure Format document is included in Profile 1.
+
+
+for format:
+In Configure Code Cleanup, include Format document (C++) in Profile 1
+Code Cleanup on Save:Under Options > Text Editor > Code Cleanup
